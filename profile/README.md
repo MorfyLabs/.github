@@ -6,14 +6,18 @@
   <a href="https://github.com/MorfyLabs/SyntraStudio"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/syntra-v3.png" width="100%" alt="Syntra Studio — Controle de RGB para Windows"></a>
   <br>
   <a href="https://github.com/MorfyLabs/Sintoniza"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/sintoniza-v4.png" width="100%" alt="Sintoniza — Rádios online para Android"></a>
+  <br>
+  <a href="https://github.com/MorfyLabs/ScreenFlow"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/screenflow-v1.png" width="100%" alt="ScreenFlow — Compartilhamento de tela, áudio e voz para Windows"></a>
 </div>
 
 <details>
-  <summary><strong>Dicas de uso dos três aplicativos</strong></summary>
+  <summary><strong>Dicas de uso dos aplicativos</strong></summary>
   <p><strong>Deckra · Como controlar o áudio pelo celular?</strong><br>
   Instale o Deckra no Windows e conecte o celular Android à mesma rede do PC. Abra o Deckra Mobile e siga as instruções de pareamento. Você pode baixar o volume do navegador sem mexer no áudio da chamada.</p>
   <p><strong>Syntra Studio · O que muda durante uma partida?</strong><br>
   No Counter-Strike 2, a iluminação pode reagir à vida, ao colete e à explosão de uma granada de luz. Em <strong>RGB on Game</strong>, selecione o jogo e escolha os efeitos para os dispositivos compatíveis.</p>
   <p><strong>Sintoniza · Como encontrar rádios perto de mim?</strong><br>
   Abra <strong>Perto</strong> e permita o acesso à localização para ver a distância até as estações. Se preferir, em <strong>Explorar</strong> você pode buscar pelo nome da cidade e salvar suas rádios favoritas.</p>
+  <p><strong>ScreenFlow · Como assistir à tela de um amigo?</strong><br>
+  Com os dois computadores na mesma rede, abra <strong>Assistir transmissões</strong> e selecione a transmissão do seu amigo.</p>
 </details>
