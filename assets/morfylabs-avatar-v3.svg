@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="454" viewBox="0 0 1600 454">
+<title>MorfyLabs — Desenvolvimento de software</title>
+<defs>
+ <linearGradient id="top" x2="1" y2=".6"><stop stop-color="#28faff"/><stop offset="1" stop-color="#00dcff"/></linearGradient>
+ <linearGradient id="left" x2="0" y2="1"><stop stop-color="#0075f9"/><stop offset="1" stop-color="#009eff"/></linearGradient>
+ <linearGradient id="right" x2=".4" y2="1"><stop stop-color="#002691"/><stop offset="1" stop-color="#0047df"/></linearGradient>
+ <linearGradient id="labs" x2="0" y2="1"><stop stop-color="#21adff"/><stop offset="1" stop-color="#0071ed"/></linearGradient>
+</defs>
+<rect width="1600" height="454" fill="#02030a"/>
+<g transform="translate(0 15)">
+<g transform="translate(721 43)">
+ <path fill="url(#top)" d="M0 18 31 0 79 28 127 0 158 18 79 65Z"/>
+ <path fill="url(#left)" d="M0 18 79 65V138L49 120V83L0 54Z"/>
+ <path fill="url(#right)" d="M158 18 79 65V138L109 120V83L158 54Z"/>
+</g>
+<g transform="translate(616 195)" fill="#fff">
+ <path d="M0 50V0H13L32 22 51 0H64V50H51V18L32 40 13 18V50Z"/>
+ <path fill-rule="evenodd" d="M97 0H117C153 0 153 50 117 50H97C61 50 61 0 97 0ZM98 11C79 11 79 39 98 39H116C135 39 135 11 116 11Z"/>
+ <path fill-rule="evenodd" d="M152 50V0H194C218 0 220 30 199 33L218 50H199L181 34H165V50ZM165 11V23H193C203 23 203 11 193 11Z"/>
+ <path d="M223 50V0H280V11H236V21H275V32H236V50ZM285 0H303L326 23 349 0H367L333 34V50H319V34Z"/>
+</g>
+<path stroke="#a7aeba" stroke-width="2" d="M619 274H690M910 274H981"/>
+<g fill="url(#labs)" transform="translate(710 260)">
+ <path d="M0 0H8V22H32V28H0Z"/>
+ <path fill-rule="evenodd" d="M43 28 60 0H69L86 28H77L74 23H55L52 28ZM59 17H70L64.5 7Z"/>
+ <path fill-rule="evenodd" d="M99 0H125Q139 0 132 13Q142 28 126 28H99ZM107 6V11H124Q129 8.5 124 6ZM107 17V22H125Q130 19.5 125 17Z"/>
+ <path d="M180 0V6H156Q151 8.5 156 11H172C185 11 185 28 172 28H147V22H171Q176 19.5 171 17H155C142 17 142 0 155 0Z"/>
+</g>
+<g fill="none" stroke="#f6fbff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M788 314 773 322 788 330M812 314 827 322 812 330"/>
+ <path stroke="#149aff" d="M804 307 796 337"/>
+</g>
+<text x="802" y="373" text-anchor="middle" fill="#d1d6e0" font-family="Arial, sans-serif" font-size="16" letter-spacing="3.4">DESENVOLVIMENTO DE SOFTWARE</text>
+</g>
+</svg>

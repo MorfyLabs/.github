@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/morfylabs-header.svg?v=2" width="100%" alt="MorfyLabs — Desenvolvimento de software">
+  <img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/morfylabs-avatar-v3.svg" width="100%" alt="MorfyLabs — Desenvolvimento de software">
   <br>
   <a href="https://github.com/MorfyLabs/Deckra"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/deckra-v3.png" width="100%" alt="Deckra — Mixer de áudio para Windows"></a>
   <br>
