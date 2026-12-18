@@ -1,47 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 322" width="1600" height="322">
-<title>MorfyLabs · Aplicativos para Windows e Android</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="454" viewBox="0 0 1600 454">
+<title>MorfyLabs — Desenvolvimento de software</title>
 <defs>
-<linearGradient id="night" x2="1" y2=".3"><stop stop-color="#090c14"/><stop offset=".62" stop-color="#10162b"/><stop offset="1" stop-color="#102326"/></linearGradient>
-<linearGradient id="wave"><stop stop-color="#ab8aff" stop-opacity="0"/><stop offset=".23" stop-color="#b19cff"/><stop offset=".62" stop-color="#54dafb"/><stop offset="1" stop-color="#ffda84"/></linearGradient>
-<linearGradient id="ice" x2="1" y2=".7"><stop stop-color="#8afffc"/><stop offset="1" stop-color="#00cfff"/></linearGradient>
-<linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#0057dd"/><stop offset="1" stop-color="#00bdff"/></linearGradient>
+ <linearGradient id="top" x2="1" y2=".6"><stop stop-color="#28faff"/><stop offset="1" stop-color="#00dcff"/></linearGradient>
+ <linearGradient id="left" x2="0" y2="1"><stop stop-color="#0075f9"/><stop offset="1" stop-color="#009eff"/></linearGradient>
+ <linearGradient id="right" x2=".4" y2="1"><stop stop-color="#002691"/><stop offset="1" stop-color="#0047df"/></linearGradient>
+ <linearGradient id="labs" x2="0" y2="1"><stop stop-color="#21adff"/><stop offset="1" stop-color="#0071ed"/></linearGradient>
 </defs>
-<rect width="1600" height="322" fill="url(#night)"/>
-<g fill="none" stroke="url(#wave)" stroke-width="1.6" opacity=".65" transform="translate(520 0) scale(.68 1)"><path d="M720 160 C915 160 948 -120 1130 138 S1370 325 1660 55"/>
-<path d="M720 162 C915 162 948 -103 1130 140 S1370 311 1660 61"/>
-<path d="M720 164 C915 164 948 -86 1130 142 S1370 297 1660 67"/>
-<path d="M720 166 C915 166 948 -69 1130 144 S1370 283 1660 73"/>
-<path d="M720 168 C915 168 948 -52 1130 146 S1370 269 1660 79"/>
-<path d="M720 170 C915 170 948 -35 1130 148 S1370 255 1660 85"/>
-<path d="M720 172 C915 172 948 -18 1130 150 S1370 241 1660 91"/>
-<path d="M720 174 C915 174 948 -1 1130 152 S1370 227 1660 97"/>
-<path d="M720 176 C915 176 948 16 1130 154 S1370 213 1660 103"/>
-<path d="M720 178 C915 178 948 33 1130 156 S1370 199 1660 109"/>
-<path d="M720 180 C915 180 948 50 1130 158 S1370 185 1660 115"/>
-<path d="M720 182 C915 182 948 67 1130 160 S1370 171 1660 121"/>
-<path d="M720 184 C915 184 948 84 1130 162 S1370 157 1660 127"/>
-<path d="M720 186 C915 186 948 101 1130 164 S1370 143 1660 133"/>
-<path d="M720 188 C915 188 948 118 1130 166 S1370 129 1660 139"/>
-<path d="M720 190 C915 190 948 135 1130 168 S1370 115 1660 145"/>
-<path d="M720 192 C915 192 948 152 1130 170 S1370 101 1660 151"/>
-<path d="M720 194 C915 194 948 169 1130 172 S1370 87 1660 157"/>
-<path d="M720 196 C915 196 948 186 1130 174 S1370 73 1660 163"/>
-<path d="M720 198 C915 198 948 203 1130 176 S1370 59 1660 169"/>
-<path d="M720 200 C915 200 948 220 1130 178 S1370 45 1660 175"/>
-<path d="M720 202 C915 202 948 237 1130 180 S1370 31 1660 181"/>
-<path d="M720 204 C915 204 948 254 1130 182 S1370 17 1660 187"/>
-<path d="M720 206 C915 206 948 271 1130 184 S1370 3 1660 193"/>
-<path d="M720 208 C915 208 948 288 1130 186 S1370 -11 1660 199"/>
-<path d="M720 210 C915 210 948 305 1130 188 S1370 -25 1660 205"/>
-<path d="M720 212 C915 212 948 322 1130 190 S1370 -39 1660 211"/></g>
-<g transform="translate(82 90)">
-<path fill="url(#ice)" d="M0 18 31 0 79 28 127 0 158 18 79 64Z"/>
-<path fill="url(#blue)" d="M0 18 79 64V140L48 122V82L0 54Z"/>
-<path fill="#0643cd" d="M158 18 79 64V140L110 122V82L158 54Z"/>
+<rect width="1600" height="454" fill="#02030a"/>
+<g transform="translate(0 15)">
+<g transform="translate(721 43)">
+ <path fill="url(#top)" d="M0 18 31 0 79 28 127 0 158 18 79 65Z"/>
+ <path fill="url(#left)" d="M0 18 79 65V138L49 120V83L0 54Z"/>
+ <path fill="url(#right)" d="M158 18 79 65V138L109 120V83L158 54Z"/>
 </g>
-<g transform="translate(288 104)" fill="none" stroke="#f4f7ff" stroke-width="10" stroke-linejoin="round">
-<path d="M0 49V0L32 34 64 0V49 M94 0H131Q144 0 144 13V36Q144 48 131 48H94Q81 48 81 36V13Q81 0 94 0Z M162 49V0H205Q218 0 218 13T205 26H162M191 26L220 49 M237 49V0H292M237 25H284 M306 -2L336 25 366 -2M336 25V49"/>
-<path stroke="#63daff" d="M404 -1V48H454M465 50L495 0 525 50M477 32H513 M540 0H580Q593 0 593 12T580 24H540V0ZM540 24H582Q596 24 596 36T582 48H540Z M668 0H627Q614 0 614 12T627 24H654Q667 24 667 36T654 48H613"/>
+<g transform="translate(616 195)" fill="#fff">
+ <path d="M0 50V0H13L32 22 51 0H64V50H51V18L32 40 13 18V50Z"/>
+ <path fill-rule="evenodd" d="M97 0H117C153 0 153 50 117 50H97C61 50 61 0 97 0ZM98 11C79 11 79 39 98 39H116C135 39 135 11 116 11Z"/>
+ <path fill-rule="evenodd" d="M152 50V0H194C218 0 220 30 199 33L218 50H199L181 34H165V50ZM165 11V23H193C203 23 203 11 193 11Z"/>
+ <path d="M223 50V0H280V11H236V21H275V32H236V50ZM285 0H303L326 23 349 0H367L333 34V50H319V34Z"/>
 </g>
-<text x="286" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#b8c6dc" letter-spacing="1">Aplicativos para Windows e Android</text>
+<path stroke="#a7aeba" stroke-width="2" d="M619 274H690M910 274H981"/>
+<g fill="url(#labs)" transform="translate(710 260)">
+ <path d="M0 0H8V22H32V28H0Z"/>
+ <path fill-rule="evenodd" d="M43 28 60 0H69L86 28H77L74 23H55L52 28ZM59 17H70L64.5 7Z"/>
+ <path fill-rule="evenodd" d="M99 0H125Q139 0 132 13Q142 28 126 28H99ZM107 6V11H124Q129 8.5 124 6ZM107 17V22H125Q130 19.5 125 17Z"/>
+ <path d="M180 0V6H156Q151 8.5 156 11H172C185 11 185 28 172 28H147V22H171Q176 19.5 171 17H155C142 17 142 0 155 0Z"/>
+</g>
+<g fill="none" stroke="#f6fbff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M788 314 773 322 788 330M812 314 827 322 812 330"/>
+ <path stroke="#149aff" d="M804 307 796 337"/>
+</g>
+<text x="802" y="373" text-anchor="middle" fill="#d1d6e0" font-family="Arial, sans-serif" font-size="16" letter-spacing="3.4">DESENVOLVIMENTO DE SOFTWARE</text>
+</g>
 </svg>
