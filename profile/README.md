@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/morfylabs-avatar-v3.svg" width="100%" alt="MorfyLabs — Desenvolvimento de software">
   <br>
-  <a href="https://github.com/MorfyLabs/Deckra"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/deckra-v3.png" width="100%" alt="Deckra — Mixer de áudio para Windows"></a>
+  <a href="https://github.com/MorfyLabs/Deckra"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/deckra-v4.png" width="100%" alt="Deckra — Mixer de áudio para Windows, com controle pelo celular Android"></a>
   <br>
   <a href="https://github.com/MorfyLabs/SyntraStudio"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/syntra-v4.png" width="100%" alt="Syntra Studio — Controle de RGB para Windows, com controle pelo celular Android"></a>
   <br>
