@@ -7,7 +7,7 @@
   <br>
   <a href="https://github.com/MorfyLabs/Sintoniza"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/sintoniza-v4.png" width="100%" alt="Sintoniza — Rádios online para Android"></a>
   <br>
-  <a href="https://github.com/MorfyLabs/ScreenFlow"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/screenflow-v1.png" width="100%" alt="ScreenFlow — Compartilhamento de tela, áudio e voz para Windows"></a>
+  <a href="https://github.com/MorfyLabs/ScreenFlow"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/screenflow-v2.png" width="100%" alt="ScreenFlow — Compartilhamento de tela, áudio e voz para Windows e Android"></a>
 </div>
 
 <details>
