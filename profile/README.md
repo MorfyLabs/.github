@@ -8,6 +8,8 @@
   <a href="https://github.com/MorfyLabs/Sintoniza"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/sintoniza-v5.png" width="100%" alt="Sintoniza — rádios online para Android"></a>
   <br>
   <a href="https://github.com/MorfyLabs/ScreenFlow"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/screenflow-v2.png" width="100%" alt="ScreenFlow — Compartilhamento de tela, áudio e voz para Windows e Android"></a>
+  <br>
+  <a href="https://github.com/MorfyLabs/FinanceFlow"><img src="https://raw.githubusercontent.com/MorfyLabs/.github/main/assets/financeflow-v1.png" width="100%" alt="FinanceFlow — financeiro e estoque de loja para Windows"></a>
 </div>
 
 <details>
@@ -22,4 +24,6 @@
   Abra <strong>Perto</strong> e permita o acesso à localização para ver a distância até as estações. Se preferir, em <strong>Explorar</strong> você pode buscar pelo nome da cidade e salvar suas rádios favoritas.</p>
   <p><strong>ScreenFlow · Como assistir à tela de um amigo?</strong><br>
   No PC, abra <strong>Assistir transmissões</strong> e escolha a do seu amigo. No celular, toque em <strong>Ver computadores</strong>. Vocês precisam estar na mesma rede (vale Radmin VPN ou Tailscale) ou no mesmo servidor ScreenFlow.</p>
+  <p><strong>FinanceFlow · Precisa de internet?</strong><br>
+  Não. Os dados ficam só no seu computador, sem conta. Em <strong>Configurações</strong> você faz uma cópia de segurança.</p>
 </details>
